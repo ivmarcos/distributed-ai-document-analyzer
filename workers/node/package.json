@@ -1,0 +1,20 @@
+{
+  "name": "document-analyzer-node-worker",
+  "version": "1.0.0",
+  "description": "Node.js worker for PDF processing",
+  "type": "module",
+  "main": "worker.js",
+  "scripts": {
+    "start": "node worker.js",
+    "dev": "nodemon worker.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "redis": "^4.6.10",
+    "pdf-parse": "^1.1.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

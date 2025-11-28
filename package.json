@@ -1,0 +1,29 @@
+{
+  "name": "distributed-ai-document-analyzer",
+  "version": "1.0.0",
+  "description": "Scalable document analyzer with Node.js, Python, RabbitMQ, and Celery",
+  "type": "module",
+  "scripts": {
+    "test": "node test-client.js",
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "logs": "docker-compose logs -f",
+    "build": "docker-compose build"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "form-data": "^4.0.0"
+  },
+  "keywords": [
+    "document-analysis",
+    "distributed-systems",
+    "rabbitmq",
+    "celery",
+    "python",
+    "nodejs",
+    "ai",
+    "nlp"
+  ],
+  "author": "",
+  "license": "MIT"
+}
